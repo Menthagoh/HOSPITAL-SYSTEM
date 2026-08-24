@@ -1,0 +1,5 @@
+prog\hospitalsystem\HospitalSystem.class
+prog\hospitalsystem\PatientCategory.class
+prog\hospitalsystem\HospitalWard.class
+prog\hospitalsystem\Inpatient.class
+prog\hospitalsystem\Patient.class
